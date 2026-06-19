@@ -1,5 +1,5 @@
 import { Request, Response } from "express";
-import { FilmeService } from "../services/filme.service";
+import { FilmeService } from "../routes/services/filme.service";
 
 const filmeService = new FilmeService();
 
